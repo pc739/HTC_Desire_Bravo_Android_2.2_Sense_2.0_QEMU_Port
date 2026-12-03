@@ -2,7 +2,7 @@
 
 **仓库名即系统真实版本：HTC Desire (Bravo)，Android 2.2，Sense 2.0**
 
-**当前版本：v1.0.0（2026-12-03）**
+**当前版本：v1.0.0（2026-12-03）** — 下载：<https://github.com/pc739/HTC_Desire_Bravo_Android_2.2_Sense_2.0_QEMU_Port/releases/tag/v1.0.0>
 
 | 项 | 值 |
 |---|---|
@@ -10,20 +10,21 @@
 | Android | 2.2（API 8，Froyo） |
 | HTC 定制 | Sense 2.0 |
 | 原厂包 | RUU_Bravo_Froyo_HTC_WWE_2.29.405.5 |
-| 引擎 | Android Emulator 旧版 goldfish（emulator-arm/emulator64-arm） |
-| 状态 | 已实测进系统 |
+| 引擎 | Android Emulator 旧版 goldfish（emulator-arm / emulator64-arm） |
+| 状态 | v1.0.0 已实测进系统 |
 
 已实测：内核完整启动、yaffs2 正确挂载 /system、zygote 稳定、system_server 运行、HTC Launcher / vending / WDMReceiver 收到 boot completed，SurfaceFlinger 正常出帧（时钟走动、状态栏刷新）。
 
-## 产物与校验（v1.0.0）
+## 产物与校验（v1.0.0，Release 附件可直接下）
 
 | 文件 | 大小 | MD5 |
 |---|---|---|
-| system.img（分卷 part0~part3 合并） | 258,198,336 B | 580e4b39e57477b80172e09d4eb76d25 |
+| system.img（part0~part3 合并） | 258,198,336 B | 580e4b39e57477b80172e09d4eb76d25 |
 | ramdisk.img（原厂 HTC ramdisk，必须用） | 167,324 B | d2ad5f61951d9ec7388197581d3ec067 |
 | kernel_armv7（自建 ARMv7 goldfish 内核） | 1,608,880 B | a729726b488c71cedfce5c327503ac34 |
+| Start_Sense2.2_QEMU.bat | 422 B | — |
 
-二进制超过 GitHub 单文件上限，本体走 CDN 分发，合并命令：
+合并：
 
 ```
 copy /b system.img.part0+system.img.part1+system.img.part2+system.img.part3 system.img
