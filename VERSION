@@ -1,0 +1,7 @@
+v1.0.0
+system=HTC Desire (Bravo) / Android 2.2 / Sense 2.0
+ruu=RUU_Bravo_Froyo_HTC_WWE_2.29.405.5
+system.img 580e4b39e57477b80172e09d4eb76d25
+ramdisk.img d2ad5f61951d9ec7388197581d3ec067
+kernel_armv7 a729726b488c71cedfce5c327503ac34
+build_date 2026-12-03
